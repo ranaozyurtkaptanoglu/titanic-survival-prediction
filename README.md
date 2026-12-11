@@ -58,7 +58,7 @@ Kaggle public score: 0.76794 (accuracy on the hidden test passengers)
 ## Repository Structure
 
 ```
-├── Hack_Day_Titanic.ipynb   # Full analysis (English & Turkish explanations)
+├── Hack_Day_Titanic.ipynb   # Full analysis with step-by-step explanations
 ├── ttrain.csv               # Training data
 ├── ttest.csv                # Test data
 ├── submission.csv           # Kaggle submission file
