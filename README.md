@@ -2,7 +2,7 @@
 
 Predicting which passengers survived the Titanic disaster with classical machine learning, following the CRISP-DM methodology.
 
-Kaggle notebook: [Titanic Survival — CRISP-DM & 8-Model Comparison](https://www.kaggle.com/code/ranazyurt/titanic-survival-prediction-crisp-dm-8-model-c)
+Kaggle notebook: [Titanic Survival — CRISP-DM & 8-Model Comparison](https://www.kaggle.com/code/ranazyurt/titanic-survival-prediction-crisp-dm-8-model-c)  
 Competition: [Titanic - Machine Learning from Disaster](https://www.kaggle.com/competitions/titanic)  
 Kaggle public score: 0.76794
 
